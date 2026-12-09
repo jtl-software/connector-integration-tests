@@ -11,8 +11,8 @@
     ],
     "require": {
         "jtl/connector-client": "^0.13",
-        "phpunit/phpunit": "^5",
-        "guzzlehttp/guzzle": "^5.3",
+        "phpunit/phpunit": "^8.5.52",
+        "guzzlehttp/guzzle": "^6.5.8",
         "ext-json": "*"
     },
     "autoload": {
